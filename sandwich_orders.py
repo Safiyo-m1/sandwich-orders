@@ -1,7 +1,6 @@
 #Name: Safiyo Mohamed
 #File: Sandwich orders  
-
-Sandwitch_orders=["Tuna", "Ham", "Turkey", "Veggie"]
+sandwich_orders = ["Tuna", "Ham", "Turkey", "Veggie"]
 finished_sandwiches = []
 
 while sandwich_orders:
